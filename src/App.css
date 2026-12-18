@@ -1,0 +1,371 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap');
+@import "tailwindcss";
+
+/* =========================================
+   MILKSURE QC - PREMIUM NEUTRAL THEME
+========================================= */
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #292D32;
+  background: #F4F4F1;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  --page-bg: #F4F4F1;
+  --surface: #FFFFFF;
+  --primary: #292D32;
+  --secondary: #777B80;
+  --muted: #969A9D;
+  --border: #E4E4E0;
+  --accent: #555B60;
+  --accent-hover: #34383D;
+  --soft-bg: #F0F0ED;
+
+  --success-bg: #E5EBE5;
+  --success-text: #526B56;
+
+  --danger-bg: #F0E5E3;
+  --danger-text: #945B55;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', sans-serif;
+  color: var(--primary);
+  background: var(--page-bg);
+}
+
+h1, h2, h3, .brand {
+  font-family: 'Manrope', sans-serif;
+  color: var(--primary);
+}
+
+/* =========================================
+   CARDS
+========================================= */
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 2px 10px rgba(30, 35, 38, 0.035);
+}
+
+/* =========================================
+   INPUT FIELDS
+========================================= */
+
+.field {
+  width: 100%;
+  border: 1px solid #DADAD5;
+  border-radius: 9px;
+  padding: 10px 11px;
+  background: #FFFFFF;
+  color: var(--primary);
+  font-size: 13px;
+  outline: none;
+}
+
+.field:focus {
+  border-color: #85898C;
+  box-shadow: 0 0 0 3px rgba(80, 85, 90, 0.08);
+}
+
+.field::placeholder {
+  color: #A0A3A5;
+}
+
+.lbl {
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  color: #707579;
+  margin: 0 0 6px;
+  letter-spacing: .025em;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.btn {
+  border-radius: 9px;
+  padding: 10px 14px;
+  font-size: 13px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  transition: .18s ease;
+  cursor: pointer;
+}
+
+.btn-green {
+  background: #34383D;
+  color: #FFFFFF;
+  border: 1px solid #34383D;
+}
+
+.btn-green:hover {
+  background: #202428;
+}
+
+.btn-light {
+  background: #EEEEEB;
+  color: #41464A;
+  border: 1px solid #EEEEEB;
+}
+
+.btn-light:hover {
+  background: #E3E3DF;
+}
+
+.btn-outline {
+  border: 1px solid #DADAD5;
+  background: #FFFFFF;
+  color: #41464A;
+}
+
+.btn-outline:hover {
+  background: #F4F4F1;
+  border-color: #BDBDB7;
+}
+
+/* =========================================
+   STATUS LABELS
+========================================= */
+
+.pill {
+  border-radius: 999px;
+  padding: 4px 9px;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .04em;
+}
+
+.pass {
+  background: var(--success-bg);
+  color: var(--success-text);
+}
+
+.fail {
+  background: var(--danger-bg);
+  color: var(--danger-text);
+}
+
+.neutral {
+  background: #EEEEEB;
+  color: #62676B;
+}
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.navbtn {
+  padding: 10px 13px;
+  border-radius: 9px;
+  color: #6D7276;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: .18s ease;
+}
+
+.navbtn:hover {
+  background: #EEEEEB;
+  color: #292D32;
+}
+
+.navbtn.active {
+  background: #E6E6E1;
+  color: #292D32;
+}
+
+/* =========================================
+   PARAMETERS
+========================================= */
+
+.parameter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 0;
+  border-bottom: 1px solid #ECECE8;
+}
+
+/* =========================================
+   TABLES
+========================================= */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+th {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  color: #777B80;
+  text-align: left;
+  padding: 12px 14px;
+  background: #F1F1EE;
+}
+
+td {
+  padding: 13px 14px;
+  border-top: 1px solid #ECECE8;
+  font-size: 12px;
+  color: #41464A;
+}
+
+tbody tr:hover {
+  background: #FAFAF8;
+}
+
+/* =========================================
+   CSV UPLOAD AREA
+========================================= */
+
+.drop {
+  border: 1.5px dashed #C9C9C2;
+  border-radius: 13px;
+  background: #FAFAF8;
+  transition: .18s ease;
+}
+
+.drop:hover {
+  border-color: #85898C;
+  background: #F3F3F0;
+}
+
+/* =========================================
+   TAILWIND COLOUR OVERRIDES
+   Removes remaining emerald and blue styling
+========================================= */
+
+/* Text colours */
+
+.text-emerald-900,
+.text-emerald-800,
+.text-emerald-700,
+.text-emerald-600,
+.text-emerald-500,
+.text-blue-900,
+.text-blue-800,
+.text-blue-700,
+.text-blue-600 {
+  color: #41464A !important;
+}
+
+/* Background colours */
+
+.bg-emerald-50,
+.bg-emerald-100,
+.bg-emerald-200,
+.bg-blue-50,
+.bg-blue-100,
+.bg-blue-200 {
+  background-color: #F0F0ED !important;
+}
+
+/* Dark primary backgrounds */
+
+.bg-emerald-800,
+.bg-emerald-900,
+.bg-emerald-950 {
+  background-color: #34383D !important;
+  color: #FFFFFF !important;
+}
+
+/* Borders */
+
+.border-emerald-100,
+.border-emerald-200,
+.border-blue-100,
+.border-blue-200 {
+  border-color: #E4E4E0 !important;
+}
+
+/* Focus rings */
+
+.focus\:ring-emerald-500:focus,
+.focus\:border-emerald-500:focus {
+  --tw-ring-color: #85898C !important;
+  border-color: #85898C !important;
+}
+
+/* =========================================
+   INFORMATION PANELS
+========================================= */
+
+.bg-blue-50,
+.bg-sky-50 {
+  background: #F0F0ED !important;
+  color: #41464A !important;
+}
+
+/* =========================================
+   TOAST NOTIFICATIONS
+========================================= */
+
+.fixed.bg-emerald-950 {
+  background: #292D32 !important;
+  color: #FFFFFF !important;
+}
+
+/* =========================================
+   GENERAL POLISH
+========================================= */
+
+button,
+input,
+select,
+textarea {
+  font-family: 'DM Sans', sans-serif;
+  transition: all .18s ease;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #85898C;
+  outline-offset: 2px;
+}
+
+::selection {
+  background: #DADAD5;
+  color: #292D32;
+}
+
+/* =========================================
+   PRINT
+========================================= */
+
+@media print {
+  header,
+  .no-print,
+  .tabsbar,
+  footer {
+    display: none !important;
+  }
+
+  body {
+    background: white !important;
+  }
+
+  .card {
+    box-shadow: none !important;
+  }
+}
